@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>File Organizer Tool</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="page">
+        <section class="hero">
+            <p class="eyebrow">SoftGrowTech Task 2 - Project 1</p>
+            <h1>File Organizer Tool</h1>
+            <p>
+                Select files below to preview how the Python program organizes them into
+                Images, Documents, Videos, Audio, Archives, Code, and Others.
+            </p>
+        </section>
+
+        <section class="tool-card">
+            <label for="fileInput">Choose files for preview</label>
+            <input id="fileInput" type="file" multiple>
+
+            <div id="summary" class="summary">No files selected yet.</div>
+            <div id="categoryList" class="category-list"></div>
+        </section>
+
+        <section class="code-card">
+            <h2>Run Python Project</h2>
+            <code>python file_organizer.py</code>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
